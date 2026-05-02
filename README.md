@@ -1,211 +1,113 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>個人簡歷 | About Me</title>
-    <style>
-        /* 全域變數設定 */
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --accent-color: #38bdf8;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-        }
-
-        /* 基礎樣式 */
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            box-sizing: border-box;
-        }
-
-        /* 主容器 */
-        .profile-card {
-            background: var(--card-bg);
-            width: 100%;
-            max-width: 600px;
-            margin: 20px;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-            border: 1px solid #334155;
-        }
-
-        /* 頭部區域 */
-        .header {
-            display: flex;
-            align-items: center;
-            gap: 25px;
-            border-bottom: 1px solid #334155;
-            padding-bottom: 25px;
-            margin-bottom: 25px;
-        }
-
-        .avatar {
-            width: 90px;
-            height: 90px;
-            border-radius: 16px;
-            object-fit: cover;
-            border: 2px solid var(--accent-color);
-        }
-
-        .info h1 {
-            margin: 0 0 5px 0;
-            font-size: 1.8rem;
-            letter-spacing: 1px;
-        }
-
-        .info .subtitle {
-            color: var(--accent-color);
-            font-size: 1rem;
-            margin: 0;
-            font-weight: 500;
-        }
-
-        /* 關於我與專長區塊 */
-        .section {
-            margin-bottom: 25px;
-        }
-
-        .section h2 {
-            font-size: 1.1rem;
-            color: var(--text-main);
-            margin: 0 0 10px 0;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .section p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            line-height: 1.6;
-            margin: 0;
-        }
-
-        /* 標籤樣式 */
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 5px;
-        }
-
-        .tag {
-            background: #1e293b;
-            color: var(--accent-color);
-            border: 1px solid rgba(56, 189, 248, 0.3);
-            padding: 6px 14px;
-            border-radius: 8px;
-            font-size: 0.85rem;
-            transition: all 0.2s ease;
-        }
-
-        .tag:hover {
-            background: var(--accent-color);
-            color: #0f172a;
-            cursor: default;
-        }
-
-        /* 底部行動呼籲與連結 */
-        .footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-top: 1px solid #334155;
-            padding-top: 25px;
-            margin-top: 10px;
-        }
-
-        .btn-contact {
-            background-color: var(--accent-color);
-            color: #0f172a;
-            padding: 10px 24px;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 0.9rem;
-            transition: opacity 0.2s;
-        }
-
-        .btn-contact:hover {
-            opacity: 0.9;
-        }
-
-        .social-icons a {
-            color: var(--text-muted);
-            text-decoration: none;
-            margin-left: 15px;
-            font-size: 0.9rem;
-            transition: color 0.2s;
-        }
-
-        .social-icons a:hover {
-            color: var(--text-main);
-        }
-
-        /* 手機板適應 */
-        @media (max-width: 480px) {
-            .header {
-                flex-direction: column;
-                text-align: center;
-                gap: 15px;
-            }
-            .footer {
-                flex-direction: column;
-                gap: 20px;
-            }
-            .social-icons a {
-                margin: 0 10px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的自我介紹</title>
+  <meta name="description" content="個人自我介紹網頁">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4a90e2, #357ABD);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    }
+    h2 {
+      border-left: 5px solid #4a90e2;
+      padding-left: 10px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+    .container {
+      padding: 0 15px;
+    }
+  </style>
 </head>
 <body>
 
-    <div class="profile-card">
-        <div class="header">
-            <img src="https://via.placeholder.com/150" alt="頭像" class="avatar">
-            <div class="info">
-                <h1>您的姓名</h1>
-                <p class="subtitle">專業領域 / 核心能力</p>
-            </div>
-        </div>
+<header>
+  <h1>鄧冠宏</h1>
+  <p>一句簡單的個人標語（例如：營運管理專家 / 正在轉職程式設計領域）</p>
+</header>
 
-        <div class="section">
-            <h2>關於我 / About</h2>
-            <p>
-                在這裡寫下一段關於您的簡短介紹。例如：專注於解決問題與持續學習，擅長將繁複的流程轉化為清晰、有效率的解決方案，並熱衷於探索新技術與市場動態。
-            </p>
-        </div>
+<div class="container">
 
-        <div class="section">
-            <h2>核心專長 / Skills</h2>
-            <div class="tags">
-                <span class="tag">專長 A</span>
-                <span class="tag">專長 B</span>
-                <span class="tag">專長 C</span>
-                <span class="tag">專長 D</span>
-            </div>
-        </div>
+<section>
+  <h2>關於我</h2>
+  <p>
+    簡單介紹你的背景，例如：擁有15年餐飲管理經驗，曾擔任區經理，負責多店營運與團隊管理，目前正在轉型學習新領域。
+  </p>
+</section>
 
-        <div class="footer">
-            <a href="mailto:your-email@example.com" class="btn-contact">聯繫合作</a>
-            <div class="social-icons">
-                <a href="#">GitHub</a>
-                <a href="#">LinkedIn</a>
-                <a href="#">Blog</a>
-            </div>
-        </div>
-    </div>
+<section>
+  <h2>學歷</h2>
+  <ul>
+    <li>蘭陽技術學院 / 電腦應用工程系</li>
+  </ul>
+</section>
+
+<section>
+  <h2>經歷</h2>
+  <ul>
+    <li>
+      <strong>餐飲集團 / 區經理</strong><br>
+      - 管理多間門市營運與人員（約20人以上）<br>
+      - 負責業績目標與營運策略制定<br>
+      - 優化流程提升營運效率
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>技能</h2>
+  <ul>
+    <li>營運管理</li>
+    <li>團隊領導</li>
+    <li>顧客服務優化</li>
+    <li>基礎電腦操作</li>
+  </ul>
+</section>
+
+<section>
+  <h2>聯絡方式</h2>
+  <p>Email: a482654032@hotmail.com</p>
+  <p>GitHub: https://github.com/yourname</p>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 鄧冠宏 | Hosted on GitHub Pages</p>
+</footer>
 
 </body>
 </html>
